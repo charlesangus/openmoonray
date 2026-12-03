@@ -32,8 +32,8 @@
 	branch = natron/v2026.29.1
 [submodule "moonray/moonray_arras/mcrt_computation"]
 	path = moonray/moonray_arras/mcrt_computation
-	url = https://github.com/dreamworksanimation/mcrt_computation.git
-	branch = main
+	url = ../mcrt_computation
+	branch = natron/m729-watcher-lost-wakeup
 [submodule "moonray/moonray_arras/mcrt_messages"]
 	path = moonray/moonray_arras/mcrt_messages
 	url = https://github.com/dreamworksanimation/mcrt_messages.git
