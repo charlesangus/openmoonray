@@ -17,7 +17,7 @@
 [submodule "moonray/moonray"]
 	path = moonray/moonray
 	url = ../moonray
-	branch = natron/v2026.29.1
+	branch = natron/m769-volume-depth
 [submodule "moonray/moonshine"]
 	path = moonray/moonshine
 	url = https://github.com/dreamworksanimation/moonshine.git
@@ -33,11 +33,11 @@
 [submodule "moonray/moonray_arras/mcrt_computation"]
 	path = moonray/moonray_arras/mcrt_computation
 	url = ../mcrt_computation
-	branch = natron/v2026.29.1
+	branch = natron/f24-main-merge-2026-12-06
 [submodule "moonray/moonray_arras/mcrt_messages"]
 	path = moonray/moonray_arras/mcrt_messages
 	url = ../mcrt_messages
-	branch = natron/v2026.29.1
+	branch = natron/m461-deepframe
 [submodule "moonray/moonray_gui"]
 	path = moonray/moonray_gui
 	url = https://github.com/dreamworksanimation/moonray_gui.git
@@ -45,7 +45,7 @@
 [submodule "moonray/hydra/hdMoonray"]
 	path = moonray/hydra/hdMoonray
 	url = ../hdMoonray
-	branch = natron/v2026.29.1
+	branch = natron/f24-main-merge-2026-12-06
 [submodule "arras/arras_render"]
 	path = arras/arras_render
 	url = https://github.com/dreamworksanimation/arras_render.git
