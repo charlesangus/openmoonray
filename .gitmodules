@@ -74,3 +74,7 @@
 	path = rats
 	url = https://github.com/dreamworksanimation/rats.git
 	branch = main
+[submodule "moonray/materialx_shaders"]
+	path = moonray/materialx_shaders
+	url = https://github.com/OpenMoonRay/materialx_shaders.git
+	branch = main
